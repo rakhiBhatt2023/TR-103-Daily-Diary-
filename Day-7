@@ -1,0 +1,29 @@
+### Day 7 - Mini Project: AI Chatbot
+
+**Topic:** Week 1 Mini Project and Revision
+
+**Work Done:**
+
+- Planned the chatbot features: chat interface, conversation memory, model selection and a custom system prompt.
+- Combined the OpenAI and Hugging Face/Ollama integrations into one chatbot with a model selection dropdown in the sidebar.
+- Used `ChatPromptTemplate` for the prompts and loaded API keys securely from the `.env` file.
+- Built the Streamlit UI with `st.chat_input`, `st.chat_message` and `st.session_state` for chat history.
+- Added sidebar controls for temperature, system prompt and a "Clear Chat" button.
+- Added error handling for API failures and empty inputs.
+- Tested the chatbot with different types of questions and fixed bugs.
+- Revised all Week 1 topics: LLMs, environment setup, APIs, local LLMs, prompt engineering and Streamlit.
+- Pushed the project to GitHub with a `requirements.txt` and `.gitignore`.
+
+**Concepts Covered:**
+
+- **End-to-end application:** Connecting the model, prompts, memory and UI into one working product.
+- **Modular design:** Keeping model logic, prompts and UI code in separate parts for easy maintenance.
+- **Error handling:** Making the app handle failures without crashing.
+- **Version control:** Using Git and GitHub to save and share project progress.
+
+**Learning:**
+
+- Completed the first end-to-end Generative AI application.
+- Understood how all Week 1 concepts work together in a real project.
+
+---
